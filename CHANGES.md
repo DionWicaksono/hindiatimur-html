@@ -1,5 +1,14 @@
 ---
 
+# Session Log — December 7, 2026
+
+## Blog: Indonesian vanilla grades
+**Files:** `blog/indonesian-vanilla-grades/index.html` (new), `blog/index.html`, `sitemap.xml`, `llms.txt`, `_agents/topics.md`
+
+- New post explaining Grade A (gourmet) vs Grade B (extraction) Indonesian vanilla, ISO 5565-1 moisture limits, vanillin and what to specify in a COA, with Article, BreadcrumbList and FAQPage JSON-LD.
+- Added a post card at the top of the blog index (category: sourcing), a sitemap entry, and an `llms.txt` line; `/blog/` lastmod set to 2026-12-07.
+- Topic queue: row 2 marked `pr #11` (already open), row 3 marked with this PR.
+
 # Session Log — November 26, 2026 (3)
 
 ## Blog: EUDR and Indonesian coffee and cacao
