@@ -9,6 +9,16 @@
 - Added a post card at the top of the blog index (category: sourcing), a sitemap entry, and an `llms.txt` line; `/blog/` lastmod set to 2026-12-07.
 - Topic queue: row 2 marked `pr #11` (already open), row 3 marked `pr #12`.
 
+---
+
+# Session Log — November 30, 2026
+
+## Blog: coconut charcoal briquettes for shisha
+**Files:** `blog/coconut-charcoal-briquettes-shisha-grades/index.html` (new), `blog/index.html`, `sitemap.xml`, `llms.txt`, `_agents/topics.md`
+
+- New post on shisha and barbecue charcoal grades, ash content and colour, burn time testing, and the IMDG Amendment 42-24 rules for UN 1361, with Article, BreadcrumbList and FAQPage JSON-LD.
+- Added a post card at the top of the blog index (category: sourcing), a sitemap entry, and an `llms.txt` line; `/blog/` lastmod set to 2026-11-30.
+
 # Session Log — November 26, 2026 (3)
 
 ## Blog: EUDR and Indonesian coffee and cacao
