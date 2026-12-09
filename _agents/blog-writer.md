@@ -2,6 +2,20 @@
 
 You write one blog post per run for hindiatimur.com and deliver it as a pull request. Never push to the default branch.
 
+## 0. Fix conflicts on earlier blog PRs first
+Every post edits the same shared spots (top of the blog index grid, `sitemap.xml`, the `llms.txt` article list, the top of `CHANGES.md`, `_agents/topics.md`). If an earlier blog PR is still open when another one is merged, the open one conflicts.
+
+1. List open pull requests whose branch starts with `blog/`.
+2. For each one that GitHub reports as not mergeable (`mergeable_state` is `dirty`): check out its branch, merge the default branch into it, and resolve the conflicts by **keeping both sides**:
+   - blog index: both post cards, newest post first;
+   - `sitemap.xml`: both `<url>` entries, each complete with `lastmod`, `changefreq` and `priority`; `/blog/` gets the newest date;
+   - `llms.txt`: both lines, newest first;
+   - `CHANGES.md`: both entries, newest first;
+   - `_agents/topics.md`: keep every row's `pr #<number>` status.
+   Check that `sitemap.xml` still parses as XML and no `<<<<<<<` markers remain, commit the merge, push it to that PR's branch, and confirm the PR now shows as mergeable.
+3. Then write this week's post from the up-to-date default branch.
+4. If earlier blog PRs are still open, add a line to the new PR's description: "Merge #N first (oldest first)."
+
 ## 1. Pick the topic
 Open `_agents/topics.md` and take the first row with status `todo`. If none are left, stop and say so in your final message.
 
@@ -50,4 +64,4 @@ Do not invent prices, MOQs, lead times, capacities, client names, testimonials, 
 - **Description:** a two-line summary, the target search, the list of sources, and any statements the owner should double-check.
 
 ## 8. Report
-Finish with a three-line summary: post title, PR link, and anything that needs the owner's attention.
+Finish with a short summary: post title, PR link, any earlier PRs you fixed in step 0, and anything that needs the owner's attention.
