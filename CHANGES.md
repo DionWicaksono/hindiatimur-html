@@ -1,5 +1,16 @@
 ---
 
+# Session Log — December 14, 2026
+
+## Blog: patchouli oil GC-MS report
+**Files:** `blog/patchouli-oil-gc-ms-report/index.html` (new), `blog/index.html`, `sitemap.xml`, `llms.txt`, `_agents/topics.md`
+
+- New post explaining what PA 30-35% means, how to read a patchouli oil GC-MS report, ISO 3757:2002 vs SNI 06-2385-2006 limits, adulteration markers and what to specify, with Article, BreadcrumbList and FAQPage JSON-LD.
+- Added a post card at the top of the blog index (category: sourcing), a sitemap entry, and an `llms.txt` line; `/blog/` lastmod set to 2026-12-14.
+- Topic queue: row 4 marked `pr #14`.
+
+---
+
 # Session Log — December 7, 2026
 
 ## Blog: Indonesian vanilla grades
