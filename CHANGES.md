@@ -1,5 +1,16 @@
 ---
 
+# Session Log — December 21, 2026
+
+## Blog: cashew kernel grades W180 to W450
+**Files:** `blog/cashew-kernel-grades-w180-w450/index.html` (new), `blog/index.html`, `sitemap.xml`, `llms.txt`, `_agents/topics.md`
+
+- New buyer's guide to cashew kernel grades: W180-W450 counts under the AFI (Sept 2023) and UNECE DDP-17 (2023) standards, W240 vs W320, scorched/dessert classes, butts, splits and pieces, moisture, EU aflatoxin limits (Regulation (EU) 2023/915) and what to specify, with Article, BreadcrumbList and FAQPage JSON-LD.
+- Added a post card at the top of the blog index (category: sourcing), a sitemap entry, and an `llms.txt` line; `/blog/` lastmod set to 2026-12-21.
+- Topic queue: row 5 marked `pr #15`.
+
+---
+
 # Session Log — December 14, 2026
 
 ## Blog: patchouli oil GC-MS report
