@@ -1,5 +1,16 @@
 ---
 
+# Session Log — December 28, 2026
+
+## Blog: FOB, CIF or DDP from Indonesia
+**Files:** `blog/fob-cif-ddp-incoterms-indonesia/index.html` (new), `blog/index.html`, `sitemap.xml`, `llms.txt`, `_agents/topics.md`
+
+- New post comparing FOB, CIF and DDP (with FCA, CFR, CIP and DAP) under Incoterms 2020 for shipments from Indonesia: risk transfer, CIF insurance minimums, the ICC's FCA/CIP guidance for containers, DDP import-clearance limits, and contract checklist, with Article, BreadcrumbList and FAQPage JSON-LD.
+- Added a post card at the top of the blog index (category: sourcing), a sitemap entry, and an `llms.txt` line; `/blog/` lastmod set to 2026-12-28.
+- Topic queue: row 6 marked `pr #16`.
+
+---
+
 # Session Log — December 14, 2026
 
 ## Blog: patchouli oil GC-MS report
