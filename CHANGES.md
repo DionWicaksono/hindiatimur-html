@@ -7,7 +7,7 @@
 
 - New post comparing FOB, CIF and DDP (with FCA, CFR, CIP and DAP) under Incoterms 2020 for shipments from Indonesia: risk transfer, CIF insurance minimums, the ICC's FCA/CIP guidance for containers, DDP import-clearance limits, and contract checklist, with Article, BreadcrumbList and FAQPage JSON-LD.
 - Added a post card at the top of the blog index (category: sourcing), a sitemap entry, and an `llms.txt` line; `/blog/` lastmod set to 2026-12-28.
-- Topic queue: row 6 marked with this PR number.
+- Topic queue: row 6 marked `pr #16`.
 
 ---
 
